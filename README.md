@@ -5,11 +5,8 @@ Front-end web developer, always learning.
 <img src="https://sass-lang.com/assets/img/logos/logo.svg"
 alt = "Alt text"
 width = "40"
-height = "45"> <img
-src="https://toppng.com/uploads/preview/react-native-svg-transformer-allows-you-import-svg-aperture-science-innovators-logo-11562851994zqcpwozsvy.png"
-alt = "Alt text"
-width = "40"
-height = "45" > <img
+height = "45"> 
+<img
 src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvE_Vrj0jS2fAjplRwTn7L5YtPIG_YRAgl0A&s"
 alt = "Alt text"
 width = "45"
