@@ -2,7 +2,7 @@
 Front-end web developer, always learning.
 
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Sass_Logo_Color.svg/768px-Sass_Logo_Color.svg.png?20150315202757"
+<img src="https://sass-lang.com/assets/img/logos/logo.svg"
 alt = "Alt text"
 width = "40"
 height = "45"> <img
