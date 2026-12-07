@@ -14,7 +14,7 @@ height = "45" > <img
 src = "https://cdn-icons-png.flaticon.com/512/627/627558.png"
 alt = "Alt text"
 width = "45"
-height = "45" > <img
+height = "40" > <img
 src = "https://www.opc-router.de/wp-content/uploads/2020/08/was-ist-json_600x250px-1.jpg"
 alt = "Alt text"
 width = "65"
@@ -35,7 +35,7 @@ height = "40" >
 src = "https://w7.pngwing.com/pngs/492/902/png-transparent-vuejs-original-wordmark-logo-icon.png"
 alt = "Alt text"
 width = "50"
-height = "60" >
+height = "50" >
 
 
 ---
