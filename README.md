@@ -35,7 +35,7 @@ height = "40" >
 src = "https://w7.pngwing.com/pngs/492/902/png-transparent-vuejs-original-wordmark-logo-icon.png"
 alt = "Alt text"
 width = "50"
-height = "70" >
+height = "60" >
 
 
 ---
